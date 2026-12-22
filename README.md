@@ -68,7 +68,7 @@
   <a href="https://github.com/Brahim-El-katib"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-3-light.svg" />
-    <img alt="team-collab — Collaborative web build created together with a fellow developer." src="./profile/cards/project-3-light.svg" width="49%" />
+    <img alt="magazin — PC &amp; electronics store (Setup 33/34) built collaboratively with PHP and CSV data." src="./profile/cards/project-3-light.svg" width="49%" />
   </picture></a>
   <a href="https://github.com/Brahim-El-katib"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg" />

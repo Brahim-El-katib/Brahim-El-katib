@@ -54,12 +54,12 @@
       "tags": ["E-Commerce", "PHP", "HTML/CSS"]
     },
     {
-      "name": "team-collab",
+      "name": "magazin",
       "url": "https://github.com/Brahim-El-katib",
-      "description": "Collaborative web build created together with a fellow developer.",
-      "language": "JavaScript",
-      "languageColor": "#F1E05A",
-      "tags": ["Collab", "Web", "GitHub"]
+      "description": "PC & electronics store (Setup 33/34) built collaboratively with PHP and CSV data.",
+      "language": "PHP",
+      "languageColor": "#4F5D95",
+      "tags": ["PHP", "Bootstrap", "E-Commerce"]
     },
     {
       "name": "next-build",
