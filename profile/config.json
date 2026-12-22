@@ -1,0 +1,118 @@
+{
+  "username": "Brahim-El-katib",
+  "shortName": "BRAHIM",
+  "role": "Full-Stack Developer",
+  "location": "Agadir, Morocco",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    {
+      "when": "today",
+      "message": "Wrapping up full-stack studies and prepping my next build"
+    },
+    {
+      "when": "this week",
+      "message": "Deepening my skills in Laravel and React"
+    },
+    {
+      "when": "last month",
+      "message": "Built Saqya — a full-stack web application"
+    },
+    {
+      "when": "2024",
+      "message": "Started my web development journey"
+    }
+  ],
+  "stack": [
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "PHP", "icon": "php" },
+    { "name": "Laravel", "icon": "laravel" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "phpMyAdmin", "icon": "phpmyadmin" },
+    { "name": "Bootstrap", "icon": "bootstrap" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Kali Linux", "icon": "kalilinux" }
+  ],
+  "projects": [
+    {
+      "name": "saqya",
+      "url": "https://github.com/Brahim-El-katib",
+      "description": "Full-stack web application built with clean structure and modern UI.",
+      "language": "PHP",
+      "languageColor": "#4F5D95",
+      "tags": ["Full-Stack", "Web App", "Project"]
+    },
+    {
+      "name": "ABRA-TECH-",
+      "url": "https://abratech.rf.gd/",
+      "description": "E-commerce site with custom product design and PHP storefront.",
+      "language": "PHP",
+      "languageColor": "#4F5D95",
+      "tags": ["E-Commerce", "PHP", "HTML/CSS"]
+    },
+    {
+      "name": "team-collab",
+      "url": "https://github.com/Brahim-El-katib",
+      "description": "Collaborative web build created together with a fellow developer.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": ["Collab", "Web", "GitHub"]
+    },
+    {
+      "name": "next-build",
+      "url": "https://github.com/Brahim-El-katib",
+      "description": "Upcoming Laravel and React project — coming soon to GitHub.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": ["Laravel", "React", "Soon"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@brahim_elkatib__dev",
+      "url": "https://www.instagram.com/brahim_elkatib__dev/",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "Brahim-El-katib",
+      "url": "https://github.com/Brahim-El-katib",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "brahim-el-katib",
+      "url": "https://www.linkedin.com/in/brahim-el-katib-07bb6339a",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "brahimlktib@gmail.com",
+      "url": "mailto:brahimlktib@gmail.com",
+      "icon": "gmail"
+    }
+  ],
+  "theme": {
+    "name": "red",
+    "light": {
+      "bg": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "avatarShades": ["#FBF3EC", "#F6DCD7", "#F3B6AE", "#EC7B72", "#E1141A", "#B20E14", "#6E070B"]
+    },
+    "dark": {
+      "bg": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "avatarShades": ["#140A0B", "#3A1216", "#6D1419", "#A6161C", "#D91B21", "#F26468", "#FBE4DF"]
+    }
+  }
+}
