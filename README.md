@@ -52,15 +52,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Brahim-El-katib"><picture>
+  <a href="https://github.com/Brahim-El-katib/SAQYA---"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-1-light.svg" />
-    <img alt="saqya — Full-stack web application built with clean structure and modern UI." src="./profile/cards/project-1-light.svg" width="49%" />
+    <img alt="SAQYA — Smart agriculture &amp; AI irrigation platform with robotics and agri-marketplace." src="./profile/cards/project-1-light.svg" width="49%" />
   </picture></a>
   <a href="https://abratech.rf.gd/"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-2-light.svg" />
-    <img alt="ABRA-TECH- — E-commerce site with custom product design and PHP storefront." src="./profile/cards/project-2-light.svg" width="49%" />
+    <img alt="ABRA-TECH — Modern e-commerce store &amp; portfolio with custom UI/UX design." src="./profile/cards/project-2-light.svg" width="49%" />
   </picture></a>
 </p>
 
