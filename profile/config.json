@@ -39,7 +39,7 @@
   "projects": [
     {
       "name": "SAQYA",
-      "url": "https://github.com/Brahim-El-katib/SAQYA---",
+      "url": "https://github.com/Brahim-El-katib/SAQYA",
       "description": "Smart agriculture & AI irrigation platform with robotics and agri-marketplace.",
       "language": "React / PHP",
       "languageColor": "#61DAFB",
