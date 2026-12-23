@@ -15,7 +15,7 @@
     },
     {
       "when": "last month",
-      "message": "Built Saqya — a full-stack web application"
+      "message": "Built SAQYA — smart agriculture & AI irrigation platform"
     },
     {
       "when": "2024",
@@ -38,20 +38,20 @@
   ],
   "projects": [
     {
-      "name": "saqya",
-      "url": "https://github.com/Brahim-El-katib",
-      "description": "Full-stack web application built with clean structure and modern UI.",
-      "language": "PHP",
-      "languageColor": "#4F5D95",
-      "tags": ["Full-Stack", "Web App", "Project"]
+      "name": "SAQYA",
+      "url": "https://github.com/Brahim-El-katib/SAQYA---",
+      "description": "Smart agriculture & AI irrigation platform with robotics and agri-marketplace.",
+      "language": "React / PHP",
+      "languageColor": "#61DAFB",
+      "tags": ["React", "PHP", "MySQL"]
     },
     {
-      "name": "ABRA-TECH-",
+      "name": "ABRA-TECH",
       "url": "https://abratech.rf.gd/",
-      "description": "E-commerce site with custom product design and PHP storefront.",
+      "description": "Modern e-commerce store & portfolio with custom UI/UX design.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "tags": ["E-Commerce", "PHP", "HTML/CSS"]
+      "tags": ["E-Commerce", "UI/UX", "PHP"]
     },
     {
       "name": "magazin",
