@@ -52,7 +52,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Brahim-El-katib/SAQYA---"><picture>
+  <a href="https://github.com/Brahim-El-katib/SAQYA"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-1-light.svg" />
     <img alt="SAQYA — Smart agriculture &amp; AI irrigation platform with robotics and agri-marketplace." src="./profile/cards/project-1-light.svg" width="49%" />
